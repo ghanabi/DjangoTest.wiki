@@ -22,4 +22,5 @@ git init
 git add .
 
 git commit -m "코멘트"
+
 git push origin master
